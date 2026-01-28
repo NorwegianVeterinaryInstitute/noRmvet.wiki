@@ -1,4 +1,4 @@
-# noRmvet <img src="https://github.com/NorwegianVeterinaryInstitute/noRmvet/blob/main/man/figures/logo.png" align="right" height="200" />
+# noRmvet <img src="https://github.com/NorwegianVeterinaryInstitute/noRmvet/blob/main/man/figures/logo.png" align="right" height="300" />
 
 The `noRmvet` package contains functions and data frames used to analyse and 
 visualize NORM-VET data from the NORM-VET database. The package also contains 
