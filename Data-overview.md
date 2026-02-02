@@ -8,7 +8,7 @@ The data frame contains three columns:
 - **analyttkode_gruppe**: The antimicrobial class of the substance
 
 ### cutoff_data
-This data frame holds information on the cutoffs defined for each substance for each bacterial species.
+This data frame holds information on the cutoffs defined for each substance for each bacterial species. Note that this table holds all defined cutoffs, even old ones. The data defined within the database only holds the actively used cutoffs.
 The data frame contains seven columns:
 - **cut_off_gruppe**: The species for which the cutoffs are defined for
 - **analyttkode_sens**: PJS substance code
