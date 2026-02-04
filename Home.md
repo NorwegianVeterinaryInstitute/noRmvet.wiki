@@ -3,3 +3,14 @@
 The `noRmvet` package contains functions and data frames used to analyse and 
 visualize NORM-VET data from the NORM-VET database. The package also contains 
 functions that are used to update the database when needed.
+
+The main functions in the package are the following:
+- `fetch_nv_mic_data()`
+- `create_mic_and_phenotype()`
+- `count_samples()`
+- `filter_nv_data()`
+- `create_micdist()`
+- `mdr()`
+- `plot_occurrence_over_time()`
+- `plot_resistance_occurrence()`
+- `plot_mdr()`
