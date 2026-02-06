@@ -8,8 +8,10 @@ The main functions in the package are listed below. Click the link to get to the
 - [create_mic_and_phenotype](https://github.com/NorwegianVeterinaryInstitute/noRmvet/wiki/01.-Extracting-data#create_mic_and_phenotype)
 - [count_samples](https://github.com/NorwegianVeterinaryInstitute/noRmvet/wiki/02.-Count-samples)
 - [filter_nv_data](https://github.com/NorwegianVeterinaryInstitute/noRmvet/wiki/03.-Filtering-data)
-- [create_micdist](https://github.com/NorwegianVeterinaryInstitute/noRmvet/wiki/04.-Create-MIC-distribution)
-- [mdr](https://github.com/NorwegianVeterinaryInstitute/noRmvet/wiki/05.-Calculate-MDR)
+- [calculate_res_occurrence](https://github.com/NorwegianVeterinaryInstitute/noRmvet/wiki/04.-Calculate-resistance-occurrence#calculate_res_occurrence)
+- [calculate_aggregated_res](https://github.com/NorwegianVeterinaryInstitute/noRmvet/wiki/04.-Calculate-resistance-occurrence#calculate_aggregated_res)
+- [create_micdist](https://github.com/NorwegianVeterinaryInstitute/noRmvet/wiki/05.-Create-MIC-distribution)
+- [mdr](https://github.com/NorwegianVeterinaryInstitute/noRmvet/wiki/06.-Calculate-MDR)
 - plot_occurrence_over_time
 - plot_resistance_occurrence
 - plot_mdr
